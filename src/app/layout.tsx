@@ -74,7 +74,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${cormorant.variable} ${inter.variable} ${greatVibes.variable} h-full`}
     >
-      <body className="min-h-full bg-ivory text-espresso antialiased selection:bg-champagne/25">
+      <body
+        suppressHydrationWarning
+        className="min-h-full bg-ivory text-espresso antialiased selection:bg-champagne/25"
+      >
         {children}
       </body>
     </html>
